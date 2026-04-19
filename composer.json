@@ -23,7 +23,7 @@
     "require-dev": {
         "brain/monkey": "^2.6",
         "codedungeon/phpunit-result-printer": "dev-master",
-        "phpunit/phpunit": "9.5.x-dev",
+        "phpunit/phpunit": "12.5.22",
         "spatie/phpunit-watcher": "dev-master"
     }
 }
